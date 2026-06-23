@@ -1,0 +1,500 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LINK GACOR KINO4D</title>
+
+<style>
+:root{--blue:#00E5FF;}
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    color:#fff;
+    min-height:100dvh;
+    padding:20px;
+
+    background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+    url('qq.JPG') center center / cover no-repeat fixed;
+
+    background-color:#000;
+}
+}
+
+.container{max-width:1200px;margin:auto}
+.header{text-align:center;margin-bottom:30px}
+
+.logo{
+    width:min(450px,80vw);
+    display:block;
+    margin:auto;
+    animation:kelapKelip .9s infinite ease-in-out;
+    will-change:filter;
+}
+
+.header p{
+    color:#bdbdbd;
+    margin-top:10px;
+    font-size:clamp(12px,2vw,16px);
+}
+
+.footer{
+    text-align:center;
+    margin-top:40px;
+    color:#888;
+    font-size:.9rem;
+}
+
+/* GRID */
+.games-grid{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    align-items:center;
+}
+
+.card-link{
+    width:min(500px,100%);
+    text-decoration:none;
+}
+
+/* CARD */
+.card{
+    position:relative;
+    padding:20px;
+    border-radius:16px;
+    background:linear-gradient(135deg,rgba(25,25,25,.75),rgba(15,15,15,.9));
+    border:1px solid rgba(255,102,0,.2);
+    transition:.3s;
+    animation:cardKelapKelip .7s infinite ease-in-out;
+    will-change:transform,box-shadow;
+    min-height:90px; /* biar semua card sama tinggi */
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    border-color:rgba(255,102,0,.7);
+    box-shadow:0 8px 20px rgba(255,68,0,.25);
+}
+
+/* GLOW */
+.card-glow{
+    position:absolute;
+    inset:0;
+    background:radial-gradient(circle at var(--x,50%) var(--y,50%),rgba(255,215,0,.15),transparent 60%);
+    opacity:0;
+    transition:.3s;
+}
+.card:hover .card-glow{opacity:1}
+
+/* CONTENT FIX (INI YANG BIKIN RAPI) */
+.card-content{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:15px;
+    position:relative;
+    z-index:2;
+}
+
+/* ICON */
+.card-icon{
+    font-size:2rem;
+    padding:10px;
+    border-radius:12px;
+    background:rgba(255,215,0,.1);
+    border:1px solid rgba(255,215,0,.2);
+    flex-shrink:0;
+}
+
+/* TEXT */
+.card-info{
+    flex:1;
+    min-width:0;
+}
+
+.card-info h3{
+    font-size:1.1rem;
+    margin-bottom:4px;
+}
+
+.card-info p{
+    color:#b0b0b0;
+    font-size:.85rem;
+}
+
+/* BUTTON */
+.card-btn{
+    position:relative;
+    overflow:hidden;
+
+    padding:14px 30px;
+    border-radius:12px;
+
+    background:linear-gradient(
+        90deg,
+        #00E5FF,
+        #0099FF,
+        #00E5FF
+    );
+
+    background-size:200% auto;
+
+    color:#fff;
+    font-size:1rem;
+    font-weight:900;
+    letter-spacing:1px;
+    text-transform:uppercase;
+
+    box-shadow:
+        0 0 15px rgba(0,229,255,.5),
+        0 0 30px rgba(0,153,255,.3);
+
+    transition:.3s;
+    animation:btnGlow 2s linear infinite;
+}
+}
+
+.card:hover .card-btn{
+    transform:scale(1.08);
+    box-shadow:
+        0 0 20px rgba(0,229,255,.8),
+        0 0 40px rgba(0,153,255,.6);
+}
+
+/* POPUP */
+.popup{
+    display:none;
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.85);
+    justify-content:center;
+    align-items:center;
+}
+
+.popup-content{position:relative}
+
+.popup-image{
+    width:min(90vw,700px);
+    max-height:85vh;
+    border-radius:15px;
+}
+
+.close{
+    position:absolute;
+    top:-15px;
+    right:-15px;
+    width:35px;
+    height:35px;
+    border-radius:50%;
+    background:var(--gold);
+    color:#000;
+    text-align:center;
+    line-height:35px;
+    cursor:pointer;
+}
+
+/* ANIMASI */
+@keyframes kelapKelip{
+    0%,100%{
+        filter:drop-shadow(0 0 8px rgba(255,215,0,.6))
+    }
+    50%{
+        filter:drop-shadow(0 0 25px rgba(255,215,0,1))
+    
+}
+}
+
+@keyframes cardKelapKelip{
+    0%,100%{box-shadow:0 0 10px rgba(255,215,0,.3)}
+    50%{box-shadow:0 0 25px rgba(255,140,0,.6)}
+}
+
+/* RESPONSIVE */
+@media(max-width:480px){
+    .card-content{gap:12px}
+    .card-icon{font-size:1.6rem;padding:8px}
+    .card-info h3{font-size:1rem}
+    .card-btn{padding:8px 12px;font-size:.75rem}
+}
+
+/* =========================
+   RUNNING TEXT PREMIUM
+========================= */
+.running-wrapper{
+    width:min(800px,100%);
+    margin:15px auto 0;
+    overflow:hidden;
+    padding:12px 0;
+
+    border-radius:12px;
+
+    background:
+    linear-gradient(
+        90deg,
+        rgba(0,229,255,.15),
+        rgba(0,229,255,.25),
+        rgba(255,140,0,.15)
+    );
+
+    border:1px solid rgba(255,215,0,.3);
+
+    box-shadow:
+        0 0 10px rgba(255,215,0,.3),
+        inset 0 0 10px rgba(255,215,0,.15);
+}
+
+.running-track{
+    display:flex;
+    width:max-content;
+    animation:marquee 20s linear infinite;
+}
+
+.running-wrapper:hover .running-track{
+    animation-play-state:paused;
+}
+
+.running-text{
+    white-space:nowrap;
+    padding-right:120px;
+
+    font-size:18px;
+    font-weight:900;
+    letter-spacing:1px;
+
+background:linear-gradient(
+90deg,
+#00E5FF,
+#FFFFFF,
+#0099FF,
+#00E5FF,
+#FFFFFF
+);
+    );
+
+    background-size:300% auto;
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+    animation:shine 3s linear infinite;
+}
+
+.fire{
+    display:inline-block;
+    margin:0 10px;
+    animation:fireGlow .7s infinite alternate;
+}
+
+@keyframes marquee{
+    from{
+        transform:translateX(0);
+    }
+    to{
+        transform:translateX(-50%);
+    }
+}
+
+@keyframes shine{
+    from{
+        background-position:0% center;
+    }
+    to{
+        background-position:300% center;
+    }
+}
+
+@keyframes fireGlow{
+    from{
+        filter:
+            drop-shadow(0 0 5px orange)
+            drop-shadow(0 0 10px red);
+        transform:scale(1);
+    }
+
+    to{
+        filter:
+            drop-shadow(0 0 15px yellow)
+            drop-shadow(0 0 25px orange);
+        transform:scale(1.15);
+    }
+}
+
+.card{
+    position:relative;
+    padding:25px;
+    border-radius:16px;
+    background:linear-gradient(135deg,rgba(25,25,25,.8),rgba(10,10,10,.95));
+    border:1px solid rgba(255,215,0,.25);
+    transition:.3s;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    min-height:90px;
+
+    animation:cardKelapKelip .8s infinite ease-in-out;
+}
+
+.card:hover{
+    transform:scale(1.05);
+    border-color:rgba(255,215,0,.7);
+    box-shadow:0 10px 25px rgba(255,215,0,.25);
+}
+
+/* tombol di dalam card */
+.card-btn{
+    position:relative;
+    overflow:hidden;
+
+    padding:14px 30px;
+    border-radius:12px;
+
+    background:linear-gradient(
+        90deg,
+        #00E5FF,
+        #0099FF,
+        #00E5FF
+    );
+
+    background-size:200% auto;
+
+    color:#fff;
+    font-size:1rem;
+    font-weight:900;
+    letter-spacing:1px;
+    text-transform:uppercase;
+
+    box-shadow:
+        0 0 15px rgba(0,229,255,.5),
+        0 0 30px rgba(0,153,255,.3);
+
+    transition:.3s;
+    animation:btnGlow 2s linear infinite;
+}
+
+.card:hover .card-btn{
+    transform:scale(1.08);
+    box-shadow:
+        0 0 20px rgba(0,229,255,.8),
+        0 0 40px rgba(0,153,255,.6);
+}
+.card-btn::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:-100%;
+    width:60%;
+    height:100%;
+
+    background:linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,.7),
+        transparent
+    );
+
+    transform:skewX(-25deg);
+}
+
+.card:hover .card-btn::before{
+    animation:shine .8s ease;
+}
+
+@keyframes shine{
+    100%{
+        left:180%;
+    }
+}
+@keyframes btnGlow{
+    0%{
+        background-position:0% center;
+    }
+    100%{
+        background-position:200% center;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+<img src="ajg2.png" class="logo">
+<p>⚠️ SITUS PUSAT SGA TERPERCAYA ⚠️</p>
+
+<div class="running-wrapper">
+    <div class="running-track">
+
+        <div class="running-text">
+            <span class="fire">🔥</span>
+            DAPATKAN TIKET LUCKYSPIN MU SEKARANG JUGA • DAFTAR DAN KLAIM VIA LIVECHAT • KHUSUS NEW MEMBER KINO4D
+            <span class="fire">🔥</span>
+        </div>
+
+        <div class="running-text">
+            <span class="fire">🔥</span>
+            DAPATKAN TIKET LUCKYSPIN MU SEKARANG JUGA • DAFTAR DAN KLAIM VIA LIVECHAT • KHUSUS NEW MEMBER KINO4D 
+            <span class="fire">🔥</span>
+        </div>
+
+    </div>
+</div>
+
+<marquee class="running-text" scrollamount="6">
+⚠️ SELAMAT DATANG DI KINO4D • BONUS MEMBER BARU • DEPOSIT & WD 24 JAM • RTP TERUPDATE HARI INI ⚠️
+</marquee>
+
+</div>
+
+<div class="games-grid">
+
+<a href="https://sanju.fun/hadiahkino" class="card-link" target="_blank">
+    <div class="card">
+        <div class="card-btn">LUCKYSPIN🎟️</div>
+    </div>
+</a>
+
+
+<a href="https://icekino.xyz/#" class="card-link" target="_blank">
+    <div class="card">
+        <div class="card-btn">DAFTAR SEKARANG🔥</div>
+    </div>
+</a>
+
+<a href="https://sanju.fun/OFC-WAKINO" class="card-link" target="_blank">
+    <div class="card">
+        <div class="card-btn">WHATSAPP KINO4D📲</div>
+		  </div>
+</a>
+
+</div>
+
+<div class="footer">© KINO4D</div>
+</div>
+
+<div id="popup" class="popup">
+<div class="popup-content">
+<span class="close">&times;</span>
+<img src="popup.png" class="popup-image">
+</div>
+</div>
+
+<script>
+const popup=document.getElementById("popup");
+const closeBtn=document.querySelector(".close");
+
+window.onload=()=>popup.style.display="flex";
+closeBtn.onclick=()=>popup.style.display="none";
+popup.onclick=e=>{if(e.target===popup)popup.style.display="none"};
+</script>
+
+</body>
+</html>
